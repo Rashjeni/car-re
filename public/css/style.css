@@ -1,0 +1,178 @@
+/* LuxeDrive Ultra-Modern Minimalist Design System */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Montserrat:wght@700;900&display=swap');
+
+:root {
+    --primary: #D40000; /* Deep Crimson Red */
+    --primary-glow: rgba(212, 0, 0, 0.3);
+    --dark: #000000;
+    --light: #FFFFFF;
+    --bg-light: #F8F9FA;
+    --bg-card: #FFFFFF;
+    --text-main: #1A1A1A;
+    --text-secondary: #666666;
+    --border: #EEEEEE;
+    --radius: 12px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg-light);
+    color: var(--text-main);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Header */
+#header {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: saturate(180%) blur(20px);
+    height: 70px;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border);
+}
+
+.logo a {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 24px;
+    letter-spacing: -1px;
+    color: var(--dark);
+    text-transform: uppercase;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.navbar a {
+    color: var(--text-main);
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: 0.2s;
+}
+
+.navbar a:hover, .navbar a.active {
+    color: var(--primary);
+}
+
+.btn-cta {
+    background: var(--dark);
+    color: var(--light);
+    padding: 10px 24px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.btn-cta:hover {
+    background: var(--primary);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px var(--primary-glow);
+}
+
+/* Hero */
+#hero {
+    height: 100vh;
+    background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.4) 100%), url('../images/hero_v3.png') center center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    padding-top: 70px;
+}
+
+.hero-content h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 82px;
+    font-weight: 900;
+    line-height: 1;
+    margin-bottom: 24px;
+    letter-spacing: -3px;
+    color: var(--dark);
+}
+
+.hero-content h1 span {
+    color: var(--primary);
+    text-shadow: 0 0 30px var(--primary-glow);
+}
+
+.hero-content p {
+    font-size: 20px;
+    color: var(--text-secondary);
+    max-width: 500px;
+    margin-bottom: 40px;
+}
+
+/* Cards */
+.card-premium {
+    background: var(--bg-card);
+    border-radius: var(--radius);
+    padding: 24px;
+    border: 1px solid var(--border);
+    transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card-premium:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+    border-color: var(--primary);
+}
+
+.card-image {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.card-title {
+    font-weight: 800;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.card-price {
+    font-weight: 800;
+    color: var(--primary);
+    font-size: 24px;
+}
+
+/* Global Sections */
+section {
+    padding: 120px 0;
+}
+
+.title-large {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 48px;
+    font-weight: 900;
+    letter-spacing: -2px;
+    margin-bottom: 16px;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: var(--text-secondary);
+    margin-bottom: 60px;
+}
